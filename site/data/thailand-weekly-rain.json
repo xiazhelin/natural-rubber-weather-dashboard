@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "dataset_id": "THAILAND_WEEKLY_RAIN_ERA5_V1",
-  "generated_at_utc": "2026-11-27T21:50:29Z",
+  "generated_at_utc": "2026-11-28T20:48:47Z",
   "period": {
     "start_date": "2022-01-03",
     "end_date": "2026-11-22",
     "week_definition": "Monday–Sunday, Asia/Bangkok local date",
     "unit": "mm"
   },
-  "overall_quality_status": "WARNING",
+  "overall_quality_status": "PASS",
   "source": {
     "source_id": "HIST_OPEN_METEO_ERA5_01",
     "source_name": "Open-Meteo Historical Weather API",
@@ -85,7 +85,7 @@
         "th_hist_north_chiang_rai"
       ],
       "point_count": 8,
-      "quality_status": "WARNING",
+      "quality_status": "PASS",
       "weekly": [
         {
           "week_start": "2022-01-03",
@@ -1870,7 +1870,7 @@
           "week_end": "2026-11-22",
           "iso_year": 2026,
           "iso_week": 47,
-          "precipitation_mm": null
+          "precipitation_mm": 29.9
         }
       ]
     },
@@ -1882,7 +1882,7 @@
         "th_hist_south_east_songkhla"
       ],
       "point_count": 2,
-      "quality_status": "WARNING",
+      "quality_status": "PASS",
       "weekly": [
         {
           "week_start": "2022-01-03",
@@ -3667,7 +3667,7 @@
           "week_end": "2026-11-22",
           "iso_year": 2026,
           "iso_week": 47,
-          "precipitation_mm": null
+          "precipitation_mm": 77.5
         }
       ]
     },
@@ -3679,7 +3679,7 @@
         "th_hist_south_west_trang"
       ],
       "point_count": 2,
-      "quality_status": "WARNING",
+      "quality_status": "PASS",
       "weekly": [
         {
           "week_start": "2022-01-03",
@@ -5464,7 +5464,7 @@
           "week_end": "2026-11-22",
           "iso_year": 2026,
           "iso_week": 47,
-          "precipitation_mm": null
+          "precipitation_mm": 23.9
         }
       ]
     },
@@ -5476,7 +5476,7 @@
         "th_hist_northeast_ubon"
       ],
       "point_count": 2,
-      "quality_status": "WARNING",
+      "quality_status": "PASS",
       "weekly": [
         {
           "week_start": "2022-01-03",
@@ -7261,7 +7261,7 @@
           "week_end": "2026-11-22",
           "iso_year": 2026,
           "iso_week": 47,
-          "precipitation_mm": null
+          "precipitation_mm": 1.4
         }
       ]
     },
@@ -7273,7 +7273,7 @@
         "th_hist_north_chiang_rai"
       ],
       "point_count": 2,
-      "quality_status": "WARNING",
+      "quality_status": "PASS",
       "weekly": [
         {
           "week_start": "2022-01-03",
@@ -9058,7 +9058,7 @@
           "week_end": "2026-11-22",
           "iso_year": 2026,
           "iso_week": 47,
-          "precipitation_mm": null
+          "precipitation_mm": 16.6
         }
       ]
     }
