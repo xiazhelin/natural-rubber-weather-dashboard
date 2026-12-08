@@ -6,9 +6,9 @@
       "source_name": "NOAA Climate Prediction Center",
       "documentation": "https://www.cpc.ncep.noaa.gov/products/precip/CWlink/ghaz/index.php",
       "data_type": "ESTIMATE",
-      "issued": "12/01/26",
+      "issued": "12/08/26",
       "valid_periods": [
-        "12/09/26–12/22/26"
+        "12/16/26–12/29/26"
       ],
       "images": [
         {
@@ -18,8 +18,8 @@
         }
       ],
       "quality_status": "PASS",
-      "last_success_at_utc": "2026-12-08T02:50:23Z",
-      "last_attempt_at_utc": "2026-12-08T02:50:23Z"
+      "last_success_at_utc": "2026-12-08T23:57:42Z",
+      "last_attempt_at_utc": "2026-12-08T23:57:42Z"
     },
     "iri_precip": {
       "title": "IRI季节降水概率",
@@ -50,8 +50,8 @@
         }
       ],
       "quality_status": "PASS",
-      "last_success_at_utc": "2026-12-08T02:50:23Z",
-      "last_attempt_at_utc": "2026-12-08T02:50:23Z"
+      "last_success_at_utc": "2026-12-08T23:57:42Z",
+      "last_attempt_at_utc": "2026-12-08T23:57:42Z"
     },
     "nmme_precip": {
       "title": "NMME月度降水距平",
@@ -83,8 +83,8 @@
         }
       ],
       "quality_status": "PASS",
-      "last_success_at_utc": "2026-12-08T02:50:23Z",
-      "last_attempt_at_utc": "2026-12-08T02:50:23Z"
+      "last_success_at_utc": "2026-12-08T23:57:42Z",
+      "last_attempt_at_utc": "2026-12-08T23:57:42Z"
     },
     "nmme_temperature": {
       "title": "NMME月度2米气温距平",
@@ -116,9 +116,9 @@
         }
       ],
       "quality_status": "PASS",
-      "last_success_at_utc": "2026-12-08T02:50:23Z",
-      "last_attempt_at_utc": "2026-12-08T02:50:23Z"
+      "last_success_at_utc": "2026-12-08T23:57:42Z",
+      "last_attempt_at_utc": "2026-12-08T23:57:42Z"
     }
   },
-  "updated_at_utc": "2026-12-08T02:50:23Z"
+  "updated_at_utc": "2026-12-08T23:57:42Z"
 }
