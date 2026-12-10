@@ -2,6 +2,13 @@
   "schema_version": 1,
   "items": [
     {
+      "filename": "seasia-temperature-2026-12-10-b3ae265c17.png",
+      "captured_at_utc": "2026-12-10T03:59:02Z",
+      "source_last_modified": "Wed, 09 Dec 2026 07:00:56 GMT",
+      "source_update_week": "2026-W50",
+      "sha256": "b3ae265c17c53c19a03ac727bf6cd3a26ddc499a8e10b870921792abd16280fd"
+    },
+    {
       "filename": "seasia-temperature-2026-12-02-4f310a49fe.png",
       "captured_at_utc": "2026-12-02T11:39:16Z",
       "source_last_modified": "Wed, 02 Dec 2026 07:00:21 GMT",
@@ -21,16 +28,9 @@
       "source_last_modified": "Wed, 18 Nov 2026 07:00:22 GMT",
       "source_update_week": "2026-W47",
       "sha256": "ce278c85a6ee0addbb5af9c509aef57af88210b4b72861dad8219229fb88a6aa"
-    },
-    {
-      "filename": "seasia-temperature-2026-11-11-20f78315f4.png",
-      "captured_at_utc": "2026-11-11T20:03:03Z",
-      "source_last_modified": "Wed, 11 Nov 2026 07:00:23 GMT",
-      "source_update_week": "2026-W46",
-      "sha256": "20f78315f425c3d4a4c3554ad10059ee31d56fe2f4868896f83f9aad369a6f1a"
     }
   ],
-  "updated_at_utc": "2026-12-02T11:39:16Z",
+  "updated_at_utc": "2026-12-10T03:59:02Z",
   "source": {
     "source_name": "NOAA Climate Prediction Center",
     "product": "Southeast Asia weekly temperature anomaly (GTS stations only)",
