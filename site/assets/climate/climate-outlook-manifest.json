@@ -18,8 +18,8 @@
         }
       ],
       "quality_status": "PASS",
-      "last_success_at_utc": "2026-12-30T20:06:18Z",
-      "last_attempt_at_utc": "2026-12-30T20:06:18Z"
+      "last_success_at_utc": "2026-12-31T20:27:01Z",
+      "last_attempt_at_utc": "2026-12-31T20:27:01Z"
     },
     "iri_precip": {
       "title": "IRI季节降水概率",
@@ -51,7 +51,7 @@
       ],
       "quality_status": "WARNING",
       "last_success_at_utc": "2026-12-25T19:13:56Z",
-      "last_attempt_at_utc": "2026-12-30T20:06:18Z",
+      "last_attempt_at_utc": "2026-12-31T20:27:01Z",
       "warning": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
     },
     "nmme_precip": {
@@ -84,8 +84,8 @@
         }
       ],
       "quality_status": "PASS",
-      "last_success_at_utc": "2026-12-30T20:06:18Z",
-      "last_attempt_at_utc": "2026-12-30T20:06:18Z"
+      "last_success_at_utc": "2026-12-31T20:27:01Z",
+      "last_attempt_at_utc": "2026-12-31T20:27:01Z"
     },
     "nmme_temperature": {
       "title": "NMME月度2米气温距平",
@@ -117,9 +117,9 @@
         }
       ],
       "quality_status": "PASS",
-      "last_success_at_utc": "2026-12-30T20:06:18Z",
-      "last_attempt_at_utc": "2026-12-30T20:06:18Z"
+      "last_success_at_utc": "2026-12-31T20:27:01Z",
+      "last_attempt_at_utc": "2026-12-31T20:27:01Z"
     }
   },
-  "updated_at_utc": "2026-12-30T20:06:18Z"
+  "updated_at_utc": "2026-12-31T20:27:01Z"
 }
